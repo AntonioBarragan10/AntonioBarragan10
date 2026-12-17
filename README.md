@@ -1,4 +1,4 @@
-
+  
 <div align="center">
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=220&section=header&text=Antonio%20Barragan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20AI%20%7C%20Automation&descSize=20&descAlignY=55"/>
@@ -10,6 +10,7 @@
 ---
 
 ## 👨‍💻 About me
+<img align="right" src="./avatar.gif" width="280" alt="Mini Antonio"/>
 
 
 I've completed my coursework in Informatics at the Autonomous University of the State of Morelos (UAEM), Mexico. I'm passionate about programming, artificial intelligence, and automation.
@@ -206,4 +207,3 @@ Open to professional opportunities and collaboration.
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=120&section=footer"/>
-
