@@ -87,7 +87,7 @@ I've completed my coursework in Informatics at the Autonomous University of the 
     </td>
     <td width="50%" valign="top">
       <img src="https://api.iconify.design/lucide/hand.svg?color=%2339d353" width="40" height="40"/>
-      <h3>Digital Whiteboard</h3>
+      <h3><a href="https://github.com/AntonioBarragan10/Digital-Whiteboard">Digital Whiteboard</a></h3>
       <p>Interactive digital whiteboard controlled through hand gestures and real-time computer vision.</p>
       <hr>
       <b>Technologies:</b> Python, OpenCV, MediaPipe, NumPy
